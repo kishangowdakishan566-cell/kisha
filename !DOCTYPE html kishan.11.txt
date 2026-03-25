@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h3>subjects list</h3>
+<ol>
+<li>mathematics</li>
+<li>science</li>
+<li>english</li>
+<li>computer</li>
+</ol>
+</body>
+</html>

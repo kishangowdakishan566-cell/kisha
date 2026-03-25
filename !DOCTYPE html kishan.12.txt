@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h3>shopping list</h3>
+<ul>
+<li>milk</li>
+<li>bread</li>
+<li>eggs</li>
+<li>sugar</li>
+</ul>
+</body>
+</html>

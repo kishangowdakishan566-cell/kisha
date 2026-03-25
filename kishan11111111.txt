@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>hyperlink example</title>
+</head>
+<body>
+<h2>HTML Hyperlink Example</h2>
+<p›Visit Google website s/p>
+<a href-"https://www.google.com >Click Here to Open Googles/a>
+</body>
+</html>
